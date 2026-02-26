@@ -1,0 +1,87 @@
+# ===========================
+# UNITY GENERATED FOLDERS
+# ===========================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[U]ser[Ss]ettings/
+[Mm]emoryCaptures/
+
+# ===========================
+# UNITY META & CACHE FILES
+# ===========================
+*.pidb.meta
+*.pdb
+*.sln
+*.csproj
+*.unityproj
+*.dll
+*.exe
+*.zip
+*.tar.gz
+
+# ===========================
+# UNITY SPECIFIC FILES
+# ===========================
+# Auto-generated shader variants
+*.shadervariants
+
+# Auto-generated sprite atlas
+*.spriteatlasv2
+
+# Auto-generated lighting data
+/Assets/StreamingAssets/aa/*.bin
+/Assets/StreamingAssets/aa/*.hash
+/Assets/StreamingAssets/aa/addressables_content_state.bin
+
+# ===========================
+# UNITY PACKAGE MANAGER
+# ===========================
+# Сохраняем manifest.json, но игнорируем временные файлы
+/Packages/packages-lock.json
+!/Packages/manifest.json
+*.meta
+
+# ===========================
+# IDE / EDITOR FILES
+# ===========================
+# Visual Studio / Rider
+.vs/
+.vscode/
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# Unity-specific IDE settings
+/[Ll]ibrary/ProjectSettings/EditorInstance.json
+/[Ll]ibrary/LastSceneManagerSetup.txt
+/[Pp]rojectSettings/EditorInstance.json
+
+# ===========================
+# OS SYSTEM FILES
+# ===========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ===========================
+# UNITY CACHE & TEMP
+# ===========================
+*.pidb.meta
+*.unitypackage
+crashlytics-build.properties
+exportproject.txt
